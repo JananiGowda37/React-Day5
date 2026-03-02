@@ -1,0 +1,48 @@
+.about-page {
+  padding: 60px 80px;
+  line-height: 1.6;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-header h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.about-section {
+  margin-bottom: 50px;
+}
+
+.about-section h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.about-box {
+  padding: 20px;
+  background-color: #f4f4f4;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.about-box:hover {
+  background-color: #e0e0e0;
+  transform: translateY(-5px);
+}
+
+.about-footer {
+  text-align: center;
+  margin-top: 40px;
+  font-style: italic;
+}
